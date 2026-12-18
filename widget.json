@@ -1,16 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T04:32:18Z",
+  "atualizado_em": "2026-12-18T04:32:35Z",
   "atualizado_em_brt": "18/12 01:32",
   "views_24h": {
-    "total": 498,
+    "total": 1317,
     "mediana_7d": 2782,
-    "variacao_pct": -82,
+    "variacao_pct": -53,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 379,
-      "certeza_en": 114,
-      "olho": 5,
+      "certeza_pt": 1215,
+      "certeza_en": 93,
+      "olho": 9,
       "lila": null
     },
     "janela": "parcial",
