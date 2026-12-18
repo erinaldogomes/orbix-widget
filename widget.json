@@ -1,16 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T18:49:41Z",
-  "atualizado_em_brt": "18/12 15:49",
+  "atualizado_em": "2026-12-18T21:49:39Z",
+  "atualizado_em_brt": "18/12 18:49",
   "views_24h": {
-    "total": 2437,
+    "total": 2117,
     "mediana_7d": 2632,
-    "variacao_pct": -7,
+    "variacao_pct": -20,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 2350,
-      "certeza_en": 82,
-      "olho": 5,
+      "certeza_pt": 2041,
+      "certeza_en": 72,
+      "olho": 4,
       "lila": null
     },
     "janela": "parcial",
@@ -20,7 +20,7 @@
     "canal": "Olho",
     "formato": "longo",
     "hora_brt": "18/12 19:00",
-    "titulo": null,
+    "titulo": "A Ronda da Noite tem PENAS escondidas embaixo da tinta",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
@@ -35,7 +35,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 1
+      "prontos_hoje": 2
     },
     {
       "canal": "Certeza EN",
@@ -59,6 +59,6 @@
       "prontos_hoje": 1
     }
   ],
-  "prontos_hoje_total": 2,
-  "producao_atualizada_em_brt": "18/12 15:49"
+  "prontos_hoje_total": 3,
+  "producao_atualizada_em_brt": "18/12 18:49"
 }
