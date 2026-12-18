@@ -1,27 +1,27 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T12:49:39Z",
-  "atualizado_em_brt": "18/12 09:49",
+  "atualizado_em": "2026-12-18T15:49:38Z",
+  "atualizado_em_brt": "18/12 12:49",
   "views_24h": {
-    "total": 1161,
+    "total": 1160,
     "mediana_7d": 2632,
     "variacao_pct": -56,
     "seta": "baixo",
     "canais": {
       "certeza_pt": 1100,
       "certeza_en": 55,
-      "olho": 6,
+      "olho": 5,
       "lila": null
     },
     "janela": "parcial",
     "lila_canal_inteiro": true
   },
   "proximo_video": {
-    "canal": "Certeza EN",
-    "formato": "short",
-    "hora_brt": "18/12 10:00",
-    "titulo": "Kaspar Hauser: the boy with NO PAST",
-    "dias_de_reserva": 17
+    "canal": "Olho",
+    "formato": "longo",
+    "hora_brt": "18/12 19:00",
+    "titulo": null,
+    "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
     "atual": 187,
@@ -35,7 +35,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 0
+      "prontos_hoje": 1
     },
     {
       "canal": "Certeza EN",
@@ -59,6 +59,6 @@
       "prontos_hoje": 1
     }
   ],
-  "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "18/12 09:49"
+  "prontos_hoje_total": 2,
+  "producao_atualizada_em_brt": "18/12 12:49"
 }
