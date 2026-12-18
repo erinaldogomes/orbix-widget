@@ -1,0 +1,26 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-18T04:30:00Z",
+  "atualizado_em_brt": "18/12 01:30",
+  "views_24h": {
+    "total": 400,
+    "mediana_7d": 2128,
+    "variacao_pct": -81,
+    "seta": "baixo",
+    "canais": { "certeza_pt": 400, "certeza_en": null, "olho": 5, "lila": null }
+  },
+  "proximo_video": {
+    "canal": "Certeza Duvidosa",
+    "formato": "short",
+    "hora_brt": "18/12 11:00",
+    "titulo": null,
+    "dias_de_reserva": null
+  },
+  "inscritos_certeza_pt": {
+    "atual": 186,
+    "meta": 500,
+    "progresso_pct": 37.2,
+    "ganho_7d": 12
+  },
+  "nota": "Valores iniciais; o gerador automatico preenche os campos nulos."
+}
