@@ -1,26 +1,31 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T04:30:00Z",
-  "atualizado_em_brt": "18/12 01:30",
+  "atualizado_em": "2026-12-18T04:17:51Z",
+  "atualizado_em_brt": "18/12 01:17",
   "views_24h": {
-    "total": 400,
-    "mediana_7d": 2128,
+    "total": 525,
+    "mediana_7d": 2782,
     "variacao_pct": -81,
     "seta": "baixo",
-    "canais": { "certeza_pt": 400, "certeza_en": null, "olho": 5, "lila": null }
+    "canais": {
+      "certeza_pt": 400,
+      "certeza_en": 120,
+      "olho": 5,
+      "lila": null
+    },
+    "defasado": true
   },
   "proximo_video": {
-    "canal": "Certeza Duvidosa",
+    "canal": "Certainty? Maybe.",
     "formato": "short",
-    "hora_brt": "18/12 11:00",
+    "hora_brt": "18/12 10:00",
     "titulo": null,
-    "dias_de_reserva": null
+    "dias_de_reserva": 17
   },
   "inscritos_certeza_pt": {
     "atual": 186,
     "meta": 500,
     "progresso_pct": 37.2,
-    "ganho_7d": 12
-  },
-  "nota": "Valores iniciais; o gerador automatico preenche os campos nulos."
+    "ganho_7d": 20
+  }
 }
