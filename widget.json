@@ -1,25 +1,25 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T12:49:44Z",
-  "atualizado_em_brt": "19/12 09:49",
+  "atualizado_em": "2026-12-19T13:05:26Z",
+  "atualizado_em_brt": "19/12 10:05",
   "views_24h": {
-    "total": 1964,
+    "total": 1943,
     "mediana_7d": 2376,
-    "variacao_pct": -17,
+    "variacao_pct": -18,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 1026,
+      "certeza_pt": 1015,
       "certeza_en": 31,
       "olho": 5,
-      "lila": 902
+      "lila": 892
     },
     "lila_canal_inteiro": true
   },
   "proximo_video": {
-    "canal": "Certeza EN",
+    "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "19/12 10:00",
-    "titulo": "Nobody ASKED Henrietta Lacks",
+    "hora_brt": "19/12 11:00",
+    "titulo": "Formigas em RODA de 370 m: por que não saíam?",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 2,
-  "producao_atualizada_em_brt": "19/12 09:49"
+  "producao_atualizada_em_brt": "19/12 10:05"
 }
