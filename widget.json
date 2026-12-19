@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T21:58:32Z",
-  "atualizado_em_brt": "19/12 18:58",
+  "atualizado_em": "2026-12-19T22:05:25Z",
+  "atualizado_em_brt": "19/12 19:05",
   "views_24h": {
-    "total": 1173,
+    "total": 1194,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1159,
+      "certeza_pt": 1180,
       "certeza_en": 1,
       "olho": 12,
       "lila": 1
     },
     "janela": "parcial",
-    "janela_horas": 3.8
+    "janela_horas": 3.9
   },
   "proximo_video": {
-    "canal": "Olho",
-    "formato": "longo",
-    "hora_brt": "19/12 19:00",
-    "titulo": "As Meninas: um REI e uma RAINHA dentro deste espelho",
+    "canal": "Certeza EN",
+    "formato": "short",
+    "hora_brt": "20/12 10:00",
+    "titulo": "Do Bulls Hate the Color RED? No.",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
@@ -32,10 +32,11 @@
   "producao": [
     {
       "canal": "Certeza PT",
-      "agora": null,
+      "agora": "Short",
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 3
+      "prontos_hoje": 3,
+      "defasado": true
     },
     {
       "canal": "Certeza EN",
@@ -60,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 5,
-  "producao_atualizada_em_brt": "19/12 18:58"
+  "producao_atualizada_em_brt": "19/12 19:05"
 }
