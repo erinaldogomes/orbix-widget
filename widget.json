@@ -1,32 +1,32 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T13:45:27Z",
-  "atualizado_em_brt": "19/12 10:45",
+  "atualizado_em": "2026-12-19T14:10:44Z",
+  "atualizado_em_brt": "19/12 11:10",
   "views_24h": {
-    "total": 1891,
+    "total": 1859,
     "mediana_7d": 2376,
-    "variacao_pct": -20,
+    "variacao_pct": -22,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 988,
-      "certeza_en": 30,
+      "certeza_pt": 971,
+      "certeza_en": 29,
       "olho": 5,
-      "lila": 868
+      "lila": 854
     },
     "lila_canal_inteiro": true
   },
   "proximo_video": {
-    "canal": "Certeza PT",
-    "formato": "short",
-    "hora_brt": "19/12 11:00",
-    "titulo": "Formigas em RODA de 370 m: por que não saíam?",
+    "canal": "Olho",
+    "formato": "longo",
+    "hora_brt": "19/12 19:00",
+    "titulo": "As Meninas: um REI e uma RAINHA dentro deste espelho",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
-    "atual": 187,
+    "atual": 188,
     "meta": 500,
-    "progresso_pct": 37.4,
-    "ganho_7d": 19
+    "progresso_pct": 37.6,
+    "ganho_7d": 20
   },
   "producao": [
     {
@@ -59,5 +59,5 @@
     }
   ],
   "prontos_hoje_total": 2,
-  "producao_atualizada_em_brt": "19/12 10:45"
+  "producao_atualizada_em_brt": "19/12 11:10"
 }
