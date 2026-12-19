@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T21:45:27Z",
-  "atualizado_em_brt": "19/12 18:45",
+  "atualizado_em": "2026-12-19T21:58:32Z",
+  "atualizado_em_brt": "19/12 18:58",
   "views_24h": {
     "total": 1173,
     "mediana_7d": null,
@@ -14,7 +14,7 @@
       "lila": 1
     },
     "janela": "parcial",
-    "janela_horas": 3.5
+    "janela_horas": 3.8
   },
   "proximo_video": {
     "canal": "Olho",
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 5,
-  "producao_atualizada_em_brt": "19/12 18:45"
+  "producao_atualizada_em_brt": "19/12 18:58"
 }
