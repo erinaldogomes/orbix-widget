@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T13:41:56Z",
-  "atualizado_em_brt": "20/12 10:41",
+  "atualizado_em": "2026-12-20T14:01:56Z",
+  "atualizado_em_brt": "20/12 11:01",
   "views_24h": {
-    "total": 3671,
+    "total": 3903,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 2314,
-      "certeza_en": 426,
-      "olho": 47,
-      "lila": 884
+      "certeza_pt": 2282,
+      "certeza_en": 679,
+      "olho": 49,
+      "lila": 893
     },
     "janela": "parcial",
-    "janela_horas": 19.5
+    "janela_horas": 19.8
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "20/12 11:00",
-    "titulo": "Martelo ou pena: quem cai PRIMEIRO na Lua? Apollo 15",
+    "hora_brt": "20/12 19:00",
+    "titulo": "Uma onda de MELAÇO matou 21 pessoas em Boston (1919)",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
@@ -42,7 +42,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 1
+      "prontos_hoje": 2
     },
     {
       "canal": "Olho",
@@ -60,6 +60,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 2,
-  "producao_atualizada_em_brt": "20/12 10:41"
+  "prontos_hoje_total": 3,
+  "producao_atualizada_em_brt": "20/12 11:01"
 }
