@@ -1,20 +1,20 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T10:47:05Z",
-  "atualizado_em_brt": "20/12 07:47",
+  "atualizado_em": "2026-12-20T11:07:05Z",
+  "atualizado_em_brt": "20/12 08:07",
   "views_24h": {
-    "total": 3475,
+    "total": 3450,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 2634,
+      "certeza_pt": 2592,
       "certeza_en": 13,
-      "olho": 52,
-      "lila": 776
+      "olho": 51,
+      "lila": 794
     },
     "janela": "parcial",
-    "janela_horas": 16.6
+    "janela_horas": 16.9
   },
   "proximo_video": {
     "canal": "Certeza EN",
@@ -39,10 +39,11 @@
     },
     {
       "canal": "Certeza EN",
-      "agora": null,
-      "etapa": null,
-      "progresso": null,
-      "prontos_hoje": 0
+      "agora": "Short",
+      "etapa": "render",
+      "progresso": 0.6,
+      "prontos_hoje": 0,
+      "defasado": true
     },
     {
       "canal": "Olho",
@@ -61,5 +62,5 @@
     }
   ],
   "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "20/12 07:47"
+  "producao_atualizada_em_brt": "20/12 08:07"
 }
