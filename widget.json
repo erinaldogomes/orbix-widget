@@ -1,32 +1,32 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T21:57:21Z",
-  "atualizado_em_brt": "20/12 18:57",
+  "atualizado_em": "2026-12-20T22:00:36Z",
+  "atualizado_em_brt": "20/12 19:00",
   "views_24h": {
-    "total": 4135,
+    "total": 4126,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1568,
-      "certeza_en": 1143,
+      "certeza_pt": 1565,
+      "certeza_en": 1140,
       "olho": 225,
-      "lila": 1199
+      "lila": 1196
     },
     "janela_horas": 24
   },
   "proximo_video": {
-    "canal": "Certeza PT",
+    "canal": "Certeza EN",
     "formato": "short",
-    "hora_brt": "20/12 19:00",
-    "titulo": "Uma onda de MELAÇO matou 21 pessoas em Boston (1919)",
-    "dias_de_reserva": 16
+    "hora_brt": "21/12 10:00",
+    "titulo": "165 Survived BOTH Bombs. Only Yamaguchi Is on Record",
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
-    "atual": 197,
+    "atual": 196,
     "meta": 500,
-    "progresso_pct": 39.4,
-    "ganho_7d": 23
+    "progresso_pct": 39.2,
+    "ganho_7d": 22
   },
   "producao": [
     {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 3,
-  "producao_atualizada_em_brt": "20/12 18:57"
+  "producao_atualizada_em_brt": "20/12 19:00"
 }
