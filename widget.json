@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T08:21:20Z",
-  "atualizado_em_brt": "20/12 05:21",
+  "atualizado_em": "2026-12-20T08:41:20Z",
+  "atualizado_em_brt": "20/12 05:41",
   "views_24h": {
     "total": 3040,
     "mediana_7d": null,
@@ -14,7 +14,7 @@
       "lila": 729
     },
     "janela": "parcial",
-    "janela_horas": 14.1
+    "janela_horas": 14.5
   },
   "proximo_video": {
     "canal": "Certeza EN",
@@ -61,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "20/12 05:21"
+  "producao_atualizada_em_brt": "20/12 05:41"
 }
