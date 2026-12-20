@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T12:43:41Z",
-  "atualizado_em_brt": "20/12 09:43",
+  "atualizado_em": "2026-12-20T13:03:41Z",
+  "atualizado_em_brt": "20/12 10:03",
   "views_24h": {
-    "total": 3275,
+    "total": 3324,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 2410,
+      "certeza_pt": 2375,
       "certeza_en": 21,
-      "olho": 49,
-      "lila": 795
+      "olho": 48,
+      "lila": 880
     },
     "janela": "parcial",
-    "janela_horas": 18.5
+    "janela_horas": 18.8
   },
   "proximo_video": {
-    "canal": "Certeza EN",
+    "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "20/12 10:00",
-    "titulo": "Do Bulls Hate the Color RED? No.",
+    "hora_brt": "20/12 11:00",
+    "titulo": "Martelo ou pena: quem cai PRIMEIRO na Lua? Apollo 15",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
@@ -40,9 +40,9 @@
     {
       "canal": "Certeza EN",
       "agora": "Short",
-      "etapa": "voz",
-      "progresso": 0.3,
-      "prontos_hoje": 0,
+      "etapa": "render",
+      "progresso": 0.6,
+      "prontos_hoje": 1,
       "defasado": true
     },
     {
@@ -61,6 +61,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "20/12 09:43"
+  "prontos_hoje_total": 2,
+  "producao_atualizada_em_brt": "20/12 10:03"
 }
