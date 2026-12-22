@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T11:39:26Z",
+  "atualizado_em": "2026-12-22T11:39:46Z",
   "atualizado_em_brt": "22/12 08:39",
   "views_24h": {
-    "total": 3878,
+    "total": 3877,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 2321,
+      "certeza_pt": 2320,
       "certeza_en": 274,
       "olho": 74,
       "lila": 1209
