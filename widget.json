@@ -1,25 +1,25 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T21:51:02Z",
-  "atualizado_em_brt": "22/12 18:51",
+  "atualizado_em": "2026-12-22T22:00:08Z",
+  "atualizado_em_brt": "22/12 19:00",
   "views_24h": {
-    "total": 4864,
+    "total": 4870,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 2394,
-      "certeza_en": 287,
+      "certeza_pt": 2387,
+      "certeza_en": 289,
       "olho": 53,
-      "lila": 2130
+      "lila": 2141
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
-    "formato": "short",
-    "hora_brt": "22/12 19:00",
-    "titulo": "A professora que SALVOU 44 alunos do meteoro na Rússia",
+    "formato": "longo",
+    "hora_brt": "22/12 20:00",
+    "titulo": "Centralia: uns mil moradores em 1980, hoje menos de 10",
     "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
@@ -61,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "22/12 18:51"
+  "producao_atualizada_em_brt": "22/12 19:00"
 }
