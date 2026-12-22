@@ -1,25 +1,25 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T22:59:35Z",
-  "atualizado_em_brt": "22/12 19:59",
+  "atualizado_em": "2026-12-22T23:19:35Z",
+  "atualizado_em_brt": "22/12 20:19",
   "views_24h": {
-    "total": 4242,
+    "total": 4084,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 2298,
-      "certeza_en": 289,
+      "certeza_pt": 2198,
+      "certeza_en": 291,
       "olho": 50,
-      "lila": 1605
+      "lila": 1545
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
-    "formato": "longo",
-    "hora_brt": "22/12 20:00",
-    "titulo": "Centralia: uns mil moradores em 1980, hoje menos de 10",
+    "formato": "short",
+    "hora_brt": "23/12 11:00",
+    "titulo": "As FADAS de papel que enganaram Conan Doyle",
     "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
@@ -31,9 +31,9 @@
   "producao": [
     {
       "canal": "Certeza PT",
-      "agora": null,
-      "etapa": null,
-      "progresso": null,
+      "agora": "Capa",
+      "etapa": "render",
+      "progresso": 0.6,
       "prontos_hoje": 0
     },
     {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "22/12 19:59"
+  "producao_atualizada_em_brt": "22/12 20:19"
 }
