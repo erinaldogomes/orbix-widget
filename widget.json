@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T13:57:49Z",
-  "atualizado_em_brt": "23/12 10:57",
+  "atualizado_em": "2026-12-23T14:07:02Z",
+  "atualizado_em_brt": "23/12 11:07",
   "views_24h": {
-    "total": 2845,
+    "total": 2828,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1473,
+      "certeza_pt": 1465,
       "certeza_en": 27,
       "olho": 31,
-      "lila": 1314
+      "lila": 1305
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "23/12 11:00",
-    "titulo": "As FADAS de papel que enganaram Conan Doyle",
-    "dias_de_reserva": 16
+    "hora_brt": "23/12 19:00",
+    "titulo": "O coração PARA quando você espirra?",
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 208,
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 6,
-  "producao_atualizada_em_brt": "23/12 10:57"
+  "producao_atualizada_em_brt": "23/12 11:07"
 }
