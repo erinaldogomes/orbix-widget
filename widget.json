@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T14:56:27Z",
-  "atualizado_em_brt": "23/12 11:56",
+  "atualizado_em": "2026-12-23T15:05:33Z",
+  "atualizado_em_brt": "23/12 12:05",
   "views_24h": {
     "total": 2747,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1359,
+      "certeza_pt": 1367,
       "certeza_en": 24,
       "olho": 31,
-      "lila": 1333
+      "lila": 1325
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "23/12 19:00",
     "titulo": "O coração PARA quando você espirra?",
-    "dias_de_reserva": 15
+    "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
     "atual": 208,
@@ -31,10 +31,11 @@
   "producao": [
     {
       "canal": "Certeza PT",
-      "agora": null,
-      "etapa": null,
-      "progresso": null,
-      "prontos_hoje": 6
+      "agora": "Short",
+      "etapa": "render",
+      "progresso": 0.6,
+      "prontos_hoje": 7,
+      "defasado": true
     },
     {
       "canal": "Certeza EN",
@@ -59,6 +60,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 6,
-  "producao_atualizada_em_brt": "23/12 11:56"
+  "prontos_hoje_total": 7,
+  "producao_atualizada_em_brt": "23/12 12:05"
 }
