@@ -1,15 +1,15 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T21:54:41Z",
-  "atualizado_em_brt": "23/12 18:54",
+  "atualizado_em": "2026-12-23T22:03:50Z",
+  "atualizado_em_brt": "23/12 19:03",
   "views_24h": {
-    "total": 1881,
+    "total": 1877,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1362,
-      "certeza_en": 13,
+      "certeza_pt": 1359,
+      "certeza_en": 12,
       "olho": 29,
       "lila": 477
     },
@@ -18,8 +18,8 @@
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "23/12 19:00",
-    "titulo": "O coração PARA quando você espirra?",
+    "hora_brt": "24/12 11:00",
+    "titulo": "Por que seus antepassados NÃO chegam a 1 bilhão",
     "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
@@ -52,13 +52,13 @@
     },
     {
       "canal": "Lila",
-      "agora": "Short",
-      "etapa": "render",
-      "progresso": 0.6,
+      "agora": null,
+      "etapa": null,
+      "progresso": null,
       "prontos_hoje": 0,
       "defasado": true
     }
   ],
   "prontos_hoje_total": 8,
-  "producao_atualizada_em_brt": "23/12 18:54"
+  "producao_atualizada_em_brt": "23/12 19:03"
 }
