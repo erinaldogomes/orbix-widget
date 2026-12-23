@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T06:38:51Z",
-  "atualizado_em_brt": "23/12 03:38",
+  "atualizado_em": "2026-12-23T06:47:56Z",
+  "atualizado_em_brt": "23/12 03:47",
   "views_24h": {
-    "total": 3037,
+    "total": 3018,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1496,
-      "certeza_en": 287,
+      "certeza_pt": 1487,
+      "certeza_en": 285,
       "olho": 30,
-      "lila": 1224
+      "lila": 1216
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "23/12 11:00",
     "titulo": "As FADAS de papel que enganaram Conan Doyle",
-    "dias_de_reserva": 14
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 208,
@@ -34,7 +34,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 0
+      "prontos_hoje": 1
     },
     {
       "canal": "Certeza EN",
@@ -59,6 +59,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "23/12 03:38"
+  "prontos_hoje_total": 1,
+  "producao_atualizada_em_brt": "23/12 03:47"
 }
