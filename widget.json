@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T21:52:41Z",
-  "atualizado_em_brt": "24/12 18:52",
+  "atualizado_em": "2026-12-24T22:12:41Z",
+  "atualizado_em_brt": "24/12 19:12",
   "views_24h": {
-    "total": 3830,
+    "total": 3841,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
       "certeza_pt": 1627,
       "certeza_en": 8,
-      "olho": 120,
-      "lila": 2075
+      "olho": 119,
+      "lila": 2087
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "24/12 19:00",
-    "titulo": "Salomão e as 700 esposas: o mais SÁBIO terminou mal",
-    "dias_de_reserva": 16
+    "hora_brt": "25/12 11:00",
+    "titulo": "O urso WOJTEK virou cabo do exército polonês",
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 215,
@@ -61,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 2,
-  "producao_atualizada_em_brt": "24/12 18:52"
+  "producao_atualizada_em_brt": "24/12 19:12"
 }
