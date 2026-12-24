@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T13:57:21Z",
-  "atualizado_em_brt": "24/12 10:57",
+  "atualizado_em": "2026-12-24T14:17:21Z",
+  "atualizado_em_brt": "24/12 11:17",
   "views_24h": {
-    "total": 2655,
+    "total": 2645,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1337,
+      "certeza_pt": 1327,
       "certeza_en": 5,
-      "olho": 66,
-      "lila": 1247
+      "olho": 73,
+      "lila": 1240
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "24/12 11:00",
-    "titulo": "Por que seus antepassados NÃO chegam a 1 bilhão",
-    "dias_de_reserva": 16
+    "hora_brt": "24/12 19:00",
+    "titulo": "Salomão e as 700 esposas: o mais SÁBIO terminou mal",
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 211,
@@ -32,8 +32,8 @@
     {
       "canal": "Certeza PT",
       "agora": "Short",
-      "etapa": "voz",
-      "progresso": 0.3,
+      "etapa": null,
+      "progresso": null,
       "prontos_hoje": 1,
       "defasado": true
     },
@@ -61,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "24/12 10:57"
+  "producao_atualizada_em_brt": "24/12 11:17"
 }
