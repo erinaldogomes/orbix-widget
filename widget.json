@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T16:52:52Z",
-  "atualizado_em_brt": "24/12 13:52",
+  "atualizado_em": "2026-12-24T17:12:52Z",
+  "atualizado_em_brt": "24/12 14:12",
   "views_24h": {
-    "total": 3319,
+    "total": 3428,
     "mediana_7d": null,
     "variacao_pct": null,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1989,
-      "certeza_en": 8,
-      "olho": 86,
-      "lila": 1236
+      "certeza_pt": 2105,
+      "certeza_en": 7,
+      "olho": 87,
+      "lila": 1229
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "24/12 19:00",
     "titulo": "Salomão e as 700 esposas: o mais SÁBIO terminou mal",
-    "dias_de_reserva": 15
+    "dias_de_reserva": 16
   },
   "inscritos_certeza_pt": {
     "atual": 211,
@@ -34,7 +34,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 1
+      "prontos_hoje": 2
     },
     {
       "canal": "Certeza EN",
@@ -45,10 +45,11 @@
     },
     {
       "canal": "Olho",
-      "agora": null,
+      "agora": "Longo",
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 0
+      "prontos_hoje": 0,
+      "defasado": true
     },
     {
       "canal": "Lila",
@@ -59,6 +60,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "24/12 13:52"
+  "prontos_hoje_total": 2,
+  "producao_atualizada_em_brt": "24/12 14:12"
 }
