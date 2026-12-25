@@ -1,16 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T13:56:27Z",
-  "atualizado_em_brt": "25/12 10:56",
+  "atualizado_em": "2026-12-25T14:16:27Z",
+  "atualizado_em_brt": "25/12 11:16",
   "views_24h": {
-    "total": 3330,
+    "total": 3309,
     "mediana_7d": 3144,
-    "variacao_pct": 6,
-    "seta": "cima",
+    "variacao_pct": 5,
+    "seta": "igual",
     "canais": {
-      "certeza_pt": 2162,
+      "certeza_pt": 2148,
       "certeza_en": 5,
-      "olho": 93,
+      "olho": 86,
       "lila": 1070
     },
     "janela_horas": 24
@@ -18,8 +18,8 @@
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "25/12 11:00",
-    "titulo": "O urso WOJTEK virou cabo do exército polonês",
+    "hora_brt": "25/12 19:00",
+    "titulo": "Em 1980 um lago inteiro DESCEU por um furo de 36 cm",
     "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 7,
-  "producao_atualizada_em_brt": "25/12 10:56"
+  "producao_atualizada_em_brt": "25/12 11:16"
 }
