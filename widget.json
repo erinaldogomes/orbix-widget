@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T21:56:11Z",
-  "atualizado_em_brt": "25/12 18:56",
+  "atualizado_em": "2026-12-25T22:06:52Z",
+  "atualizado_em_brt": "25/12 19:06",
   "views_24h": {
-    "total": 1811,
+    "total": 1795,
     "mediana_7d": 3061,
     "variacao_pct": -41,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 1614,
+      "certeza_pt": 1621,
       "dossie": 0,
       "olho": 45,
-      "lila": 152,
+      "lila": 129,
       "certeza_en": 4
     },
     "janela_horas": 24
@@ -19,9 +19,9 @@
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "25/12 19:00",
-    "titulo": "Em 1980 um lago inteiro DESCEU por um furo de 36 cm",
-    "dias_de_reserva": 15
+    "hora_brt": "26/12 11:00",
+    "titulo": "Ouviram este VULCÃO a quase 5 mil km",
+    "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
     "atual": 221,
@@ -68,5 +68,5 @@
     }
   ],
   "prontos_hoje_total": 10,
-  "producao_atualizada_em_brt": "25/12 18:56"
+  "producao_atualizada_em_brt": "25/12 19:06"
 }
