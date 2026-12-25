@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T16:28:06Z",
+  "atualizado_em": "2026-12-25T16:28:34Z",
   "atualizado_em_brt": "25/12 13:28",
   "views_24h": {
-    "total": 2738,
+    "total": 2737,
     "mediana_7d": 3061,
     "variacao_pct": -11,
     "seta": "baixo",
@@ -11,7 +11,7 @@
       "certeza_pt": 1587,
       "dossie": 0,
       "olho": 84,
-      "lila": 1067,
+      "lila": 1066,
       "certeza_en": 2
     },
     "janela_horas": 24
