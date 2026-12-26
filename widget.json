@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T01:40:48Z",
-  "atualizado_em_brt": "25/12 22:40",
+  "atualizado_em": "2026-12-26T02:00:48Z",
+  "atualizado_em_brt": "25/12 23:00",
   "views_24h": {
-    "total": 3542,
+    "total": 3589,
     "mediana_7d": 3061,
-    "variacao_pct": 16,
+    "variacao_pct": 17,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 2246,
+      "certeza_pt": 2294,
       "dossie": 0,
-      "olho": 41,
-      "lila": 1255,
+      "olho": 42,
+      "lila": 1253,
       "certeza_en": 4
     },
     "janela_horas": 24
@@ -21,7 +21,7 @@
     "formato": "short",
     "hora_brt": "26/12 11:00",
     "titulo": "Ouviram este VULCÃO a quase 5 mil km",
-    "dias_de_reserva": 14
+    "dias_de_reserva": 12
   },
   "inscritos_certeza_pt": {
     "atual": 221,
@@ -68,5 +68,5 @@
     }
   ],
   "prontos_hoje_total": 10,
-  "producao_atualizada_em_brt": "25/12 22:40"
+  "producao_atualizada_em_brt": "25/12 23:00"
 }
