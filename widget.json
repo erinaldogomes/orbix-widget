@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T21:57:57Z",
-  "atualizado_em_brt": "26/12 18:57",
+  "atualizado_em": "2026-12-26T22:07:18Z",
+  "atualizado_em_brt": "26/12 19:07",
   "views_24h": {
-    "total": 3840,
+    "total": 3856,
     "mediana_7d": 3277,
-    "variacao_pct": 17,
+    "variacao_pct": 18,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 2547,
-      "dossie": 0,
+      "certeza_pt": 2544,
+      "dossie": 1,
       "olho": 22,
-      "lila": 1271
+      "lila": 1289
     },
     "janela_horas": 24
   },
   "proximo_video": {
-    "canal": "Olho",
-    "formato": "longo",
-    "hora_brt": "26/12 19:00",
-    "titulo": "Juram ver um DINOSSAURO neste quadro de Bruegel de 1562",
-    "dias_de_reserva": 13
+    "canal": "Certeza PT",
+    "formato": "short",
+    "hora_brt": "27/12 11:00",
+    "titulo": "Guerra dos EMUS: 9.860 balas e nem guerra foi",
+    "dias_de_reserva": 12
   },
   "inscritos_certeza_pt": {
     "atual": 226,
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 7,
-  "producao_atualizada_em_brt": "26/12 18:57"
+  "producao_atualizada_em_brt": "26/12 19:07"
 }
