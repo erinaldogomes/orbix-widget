@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T20:10:34Z",
-  "atualizado_em_brt": "26/12 17:10",
+  "atualizado_em": "2026-12-26T20:30:34Z",
+  "atualizado_em_brt": "26/12 17:30",
   "views_24h": {
-    "total": 3930,
+    "total": 3924,
     "mediana_7d": 3277,
     "variacao_pct": 20,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 2631,
+      "certeza_pt": 2617,
       "dossie": 0,
       "olho": 25,
-      "lila": 1274
+      "lila": 1282
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "longo",
     "hora_brt": "26/12 19:00",
     "titulo": "Juram ver um DINOSSAURO neste quadro de Bruegel de 1562",
-    "dias_de_reserva": 12
+    "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
     "atual": 226,
@@ -34,7 +34,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 6
+      "prontos_hoje": 7
     },
     {
       "canal": "Dossiê",
@@ -59,6 +59,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 6,
-  "producao_atualizada_em_brt": "26/12 17:10"
+  "prontos_hoje_total": 7,
+  "producao_atualizada_em_brt": "26/12 17:30"
 }
