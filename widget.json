@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T01:02:41Z",
-  "atualizado_em_brt": "26/12 22:02",
+  "atualizado_em": "2026-12-27T01:22:41Z",
+  "atualizado_em_brt": "26/12 22:22",
   "views_24h": {
-    "total": 3012,
+    "total": 2987,
     "mediana_7d": 3277,
-    "variacao_pct": -8,
+    "variacao_pct": -9,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 1957,
+      "certeza_pt": 1922,
       "dossie": 7,
-      "olho": 21,
-      "lila": 1027
+      "olho": 19,
+      "lila": 1039
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "27/12 11:00",
     "titulo": "Guerra dos EMUS: 9.860 balas e nem guerra foi",
-    "dias_de_reserva": 12
+    "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
     "atual": 225,
@@ -31,10 +31,11 @@
   "producao": [
     {
       "canal": "Certeza PT",
-      "agora": null,
-      "etapa": null,
-      "progresso": null,
-      "prontos_hoje": 7
+      "agora": "Short",
+      "etapa": "render",
+      "progresso": 0.6,
+      "prontos_hoje": 8,
+      "defasado": true
     },
     {
       "canal": "Dossiê",
@@ -59,6 +60,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 7,
-  "producao_atualizada_em_brt": "26/12 22:02"
+  "prontos_hoje_total": 8,
+  "producao_atualizada_em_brt": "26/12 22:22"
 }
