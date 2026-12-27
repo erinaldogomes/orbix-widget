@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T12:02:56Z",
-  "atualizado_em_brt": "27/12 09:02",
+  "atualizado_em": "2026-12-27T14:13:09Z",
+  "atualizado_em_brt": "27/12 11:13",
   "views_24h": {
-    "total": 2736,
+    "total": 2921,
     "mediana_7d": 3061,
-    "variacao_pct": -11,
-    "seta": "baixo",
+    "variacao_pct": -5,
+    "seta": "igual",
     "canais": {
-      "certeza_pt": 1704,
+      "certeza_pt": 1903,
       "dossie": 8,
-      "olho": 33,
-      "lila": 991
+      "olho": 34,
+      "lila": 976
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "27/12 11:00",
-    "titulo": "Guerra dos EMUS: 9.860 balas e nem guerra foi",
-    "dias_de_reserva": 14
+    "hora_brt": "27/12 19:00",
+    "titulo": "O homem mais ALTO do mundo morreu de uma bolha",
+    "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
     "atual": 225,
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "27/12 09:02"
+  "producao_atualizada_em_brt": "27/12 11:13"
 }
