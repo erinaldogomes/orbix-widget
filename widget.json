@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T21:50:30Z",
-  "atualizado_em_brt": "28/12 18:50",
+  "atualizado_em": "2026-12-28T22:10:30Z",
+  "atualizado_em_brt": "28/12 19:10",
   "views_24h": {
-    "total": 2691,
+    "total": 2712,
     "mediana_7d": 2855,
-    "variacao_pct": -6,
-    "seta": "baixo",
+    "variacao_pct": -5,
+    "seta": "igual",
     "canais": {
-      "certeza_pt": 2530,
+      "certeza_pt": 2550,
       "dossie": 1,
       "olho": 86,
-      "lila": 74
+      "lila": 75
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "28/12 19:00",
-    "titulo": "Tardígrado no espaço: com sol inteiro, só 3 ACORDARAM",
-    "dias_de_reserva": 14
+    "hora_brt": "29/12 11:00",
+    "titulo": "E se o Sol SUMISSE?",
+    "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
     "atual": 235,
@@ -61,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 3,
-  "producao_atualizada_em_brt": "28/12 18:50"
+  "producao_atualizada_em_brt": "28/12 19:10"
 }
