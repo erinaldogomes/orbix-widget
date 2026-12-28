@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T16:29:52Z",
-  "atualizado_em_brt": "28/12 13:29",
+  "atualizado_em": "2026-12-28T16:49:52Z",
+  "atualizado_em_brt": "28/12 13:49",
   "views_24h": {
-    "total": 2371,
+    "total": 2378,
     "mediana_7d": 2855,
     "variacao_pct": -17,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 2239,
+      "certeza_pt": 2246,
       "dossie": 1,
       "olho": 64,
       "lila": 67
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "28/12 19:00",
     "titulo": "Tardígrado no espaço: com sol inteiro, só 3 ACORDARAM",
-    "dias_de_reserva": 13
+    "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
     "atual": 234,
@@ -34,7 +34,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 1
+      "prontos_hoje": 2
     },
     {
       "canal": "Dossiê",
@@ -59,6 +59,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 1,
-  "producao_atualizada_em_brt": "28/12 13:29"
+  "prontos_hoje_total": 2,
+  "producao_atualizada_em_brt": "28/12 13:49"
 }
