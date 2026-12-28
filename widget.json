@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T11:29:16Z",
-  "atualizado_em_brt": "28/12 08:29",
+  "atualizado_em": "2026-12-28T11:38:25Z",
+  "atualizado_em_brt": "28/12 08:38",
   "views_24h": {
-    "total": 2323,
+    "total": 2327,
     "mediana_7d": 2855,
-    "variacao_pct": -19,
+    "variacao_pct": -18,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 2241,
+      "certeza_pt": 2245,
       "dossie": 0,
       "olho": 14,
       "lila": 68
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "28/12 11:00",
     "titulo": "ONODA lutou quase 30 anos depois que a guerra acabou",
-    "dias_de_reserva": 13
+    "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
     "atual": 232,
@@ -32,9 +32,9 @@
     {
       "canal": "Certeza PT",
       "agora": "Short",
-      "etapa": "render",
-      "progresso": 0.6,
-      "prontos_hoje": 0,
+      "etapa": null,
+      "progresso": null,
+      "prontos_hoje": 1,
       "defasado": true
     },
     {
@@ -60,6 +60,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "28/12 08:29"
+  "prontos_hoje_total": 1,
+  "producao_atualizada_em_brt": "28/12 08:38"
 }
