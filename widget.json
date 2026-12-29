@@ -1,25 +1,25 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T13:53:27Z",
-  "atualizado_em_brt": "29/12 10:53",
+  "atualizado_em": "2026-12-29T14:13:27Z",
+  "atualizado_em_brt": "29/12 11:13",
   "views_24h": {
-    "total": 3307,
+    "total": 3434,
     "mediana_7d": 2855,
-    "variacao_pct": 16,
+    "variacao_pct": 20,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 2177,
+      "certeza_pt": 2313,
       "dossie": 3,
-      "olho": 99,
-      "lila": 1028
+      "olho": 98,
+      "lila": 1020
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "29/12 11:00",
-    "titulo": "E se o Sol SUMISSE?",
+    "hora_brt": "29/12 15:00",
+    "titulo": "Mito ou fato CORRENDO: você acerta antes do Douglas?",
     "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
@@ -31,10 +31,11 @@
   "producao": [
     {
       "canal": "Certeza PT",
-      "agora": null,
-      "etapa": null,
-      "progresso": null,
-      "prontos_hoje": 2
+      "agora": "Short",
+      "etapa": "render",
+      "progresso": 0.6,
+      "prontos_hoje": 2,
+      "defasado": true
     },
     {
       "canal": "Dossiê",
@@ -60,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 2,
-  "producao_atualizada_em_brt": "29/12 10:53"
+  "producao_atualizada_em_brt": "29/12 11:13"
 }
