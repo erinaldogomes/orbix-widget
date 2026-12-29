@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T19:07:11Z",
-  "atualizado_em_brt": "29/12 16:07",
+  "atualizado_em": "2026-12-29T19:16:18Z",
+  "atualizado_em_brt": "29/12 16:16",
   "views_24h": {
-    "total": 4243,
+    "total": 4286,
     "mediana_7d": 2855,
-    "variacao_pct": 49,
+    "variacao_pct": 50,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 3149,
+      "certeza_pt": 3197,
       "dossie": 2,
       "olho": 53,
-      "lila": 1039
+      "lila": 1034
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "longo",
     "hora_brt": "29/12 19:00",
     "titulo": "A Virgem do Chanceler Rolin tem uma cidade sem nome",
-    "dias_de_reserva": 14
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 241,
@@ -34,7 +34,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 3
+      "prontos_hoje": 4
     },
     {
       "canal": "Dossiê",
@@ -59,6 +59,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 3,
-  "producao_atualizada_em_brt": "29/12 16:07"
+  "prontos_hoje_total": 4,
+  "producao_atualizada_em_brt": "29/12 16:16"
 }
