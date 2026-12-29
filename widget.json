@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T03:39:58Z",
-  "atualizado_em_brt": "29/12 00:39",
+  "atualizado_em": "2026-12-29T03:43:55Z",
+  "atualizado_em_brt": "29/12 00:43",
   "views_24h": {
-    "total": 3867,
+    "total": 3861,
     "mediana_7d": 2855,
     "variacao_pct": 35,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 2699,
+      "certeza_pt": 2693,
       "dossie": 2,
       "olho": 98,
       "lila": 1068
@@ -23,10 +23,10 @@
     "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
-    "atual": 235,
+    "atual": 241,
     "meta": 500,
-    "progresso_pct": 47,
-    "ganho_7d": 28
+    "progresso_pct": 48.2,
+    "ganho_7d": 34
   },
   "producao": [
     {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "29/12 00:39"
+  "producao_atualizada_em_brt": "29/12 00:43"
 }
