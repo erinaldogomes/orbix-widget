@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T21:42:26Z",
-  "atualizado_em_brt": "29/12 18:42",
+  "atualizado_em": "2026-12-29T22:02:26Z",
+  "atualizado_em_brt": "29/12 19:02",
   "views_24h": {
-    "total": 4241,
+    "total": 4251,
     "mediana_7d": 2855,
     "variacao_pct": 49,
     "seta": "cima",
@@ -11,16 +11,16 @@
       "certeza_pt": 3171,
       "dossie": 2,
       "olho": 32,
-      "lila": 1036
+      "lila": 1046
     },
     "janela_horas": 24
   },
   "proximo_video": {
-    "canal": "Olho",
-    "formato": "longo",
-    "hora_brt": "29/12 19:00",
-    "titulo": "A Virgem do Chanceler Rolin tem uma cidade sem nome",
-    "dias_de_reserva": 15
+    "canal": "Certeza PT",
+    "formato": "short",
+    "hora_brt": "30/12 11:00",
+    "titulo": "Porco-espinho ATIRA espinhos? Não.",
+    "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
     "atual": 241,
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 4,
-  "producao_atualizada_em_brt": "29/12 18:42"
+  "producao_atualizada_em_brt": "29/12 19:02"
 }
