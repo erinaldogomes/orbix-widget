@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T13:47:31Z",
-  "atualizado_em_brt": "30/12 10:47",
+  "atualizado_em": "2026-12-30T14:07:31Z",
+  "atualizado_em_brt": "30/12 11:07",
   "views_24h": {
-    "total": 2835,
+    "total": 2708,
     "mediana_7d": 2668,
-    "variacao_pct": 6,
-    "seta": "cima",
+    "variacao_pct": 1,
+    "seta": "igual",
     "canais": {
-      "certeza_pt": 2784,
+      "certeza_pt": 2657,
       "dossie": 2,
       "olho": 19,
       "lila": 30
@@ -16,11 +16,11 @@
     "janela_horas": 24
   },
   "proximo_video": {
-    "canal": "Certeza PT",
-    "formato": "short",
-    "hora_brt": "30/12 11:00",
-    "titulo": "Porco-espinho ATIRA espinhos? Não.",
-    "dias_de_reserva": 16
+    "canal": "Dossiê",
+    "formato": "longo",
+    "hora_brt": "30/12 19:00",
+    "titulo": "Tanque de Siloé: obra num cano achou os degraus em 2004",
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 243,
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 3,
-  "producao_atualizada_em_brt": "30/12 10:47"
+  "producao_atualizada_em_brt": "30/12 11:07"
 }
