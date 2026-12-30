@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T10:22:59Z",
-  "atualizado_em_brt": "30/12 07:22",
+  "atualizado_em": "2026-12-30T10:42:59Z",
+  "atualizado_em_brt": "30/12 07:42",
   "views_24h": {
-    "total": 2830,
+    "total": 2848,
     "mediana_7d": 2668,
-    "variacao_pct": 6,
+    "variacao_pct": 7,
     "seta": "cima",
     "canais": {
-      "certeza_pt": 2779,
+      "certeza_pt": 2797,
       "dossie": 2,
       "olho": 21,
       "lila": 28
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "30/12 11:00",
     "titulo": "Porco-espinho ATIRA espinhos? Não.",
-    "dias_de_reserva": 14
+    "dias_de_reserva": 15
   },
   "inscritos_certeza_pt": {
     "atual": 243,
@@ -34,7 +34,7 @@
       "agora": null,
       "etapa": null,
       "progresso": null,
-      "prontos_hoje": 0
+      "prontos_hoje": 1
     },
     {
       "canal": "Dossiê",
@@ -59,6 +59,6 @@
       "defasado": true
     }
   ],
-  "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "30/12 07:22"
+  "prontos_hoje_total": 1,
+  "producao_atualizada_em_brt": "30/12 07:42"
 }
