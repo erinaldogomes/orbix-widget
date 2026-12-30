@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T22:09:14Z",
-  "atualizado_em_brt": "30/12 19:09",
+  "atualizado_em": "2026-12-30T22:29:14Z",
+  "atualizado_em_brt": "30/12 19:29",
   "views_24h": {
-    "total": 2235,
+    "total": 2222,
     "mediana_7d": 2668,
-    "variacao_pct": -16,
+    "variacao_pct": -17,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 2186,
-      "dossie": 2,
-      "olho": 21,
-      "lila": 26
+      "certeza_pt": 2142,
+      "dossie": 3,
+      "olho": 20,
+      "lila": 57
     },
     "janela_horas": 24
   },
@@ -20,7 +20,7 @@
     "formato": "short",
     "hora_brt": "31/12 11:00",
     "titulo": "C.S. Lewis: por que Deus permite o SOFRIMENTO?",
-    "dias_de_reserva": 15
+    "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
     "atual": 245,
@@ -61,5 +61,5 @@
     }
   ],
   "prontos_hoje_total": 3,
-  "producao_atualizada_em_brt": "30/12 19:09"
+  "producao_atualizada_em_brt": "30/12 19:29"
 }
