@@ -1,26 +1,26 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T21:57:58Z",
-  "atualizado_em_brt": "31/12 18:57",
+  "atualizado_em": "2026-12-31T22:07:07Z",
+  "atualizado_em_brt": "31/12 19:07",
   "views_24h": {
-    "total": 2204,
+    "total": 2201,
     "mediana_7d": 2658,
     "variacao_pct": -17,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 1039,
+      "certeza_pt": 1043,
       "dossie": 6,
       "olho": 20,
-      "lila": 1139
+      "lila": 1132
     },
     "janela_horas": 24
   },
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "31/12 19:00",
-    "titulo": "Petrov e o alarme nuclear FALSO de 1983",
-    "dias_de_reserva": 14
+    "hora_brt": "01/01 11:00",
+    "titulo": "Garotas do Rádio: por que elas BRILHAVAM no escuro?",
+    "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
     "atual": 249,
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "31/12 18:57"
+  "producao_atualizada_em_brt": "31/12 19:07"
 }
