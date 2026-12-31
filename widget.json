@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T13:49:13Z",
-  "atualizado_em_brt": "31/12 10:49",
+  "atualizado_em": "2026-12-31T14:09:13Z",
+  "atualizado_em_brt": "31/12 11:09",
   "views_24h": {
-    "total": 2623,
+    "total": 2610,
     "mediana_7d": 2658,
-    "variacao_pct": -1,
+    "variacao_pct": -2,
     "seta": "igual",
     "canais": {
-      "certeza_pt": 1454,
+      "certeza_pt": 1441,
       "dossie": 6,
       "olho": 27,
       "lila": 1136
@@ -18,8 +18,8 @@
   "proximo_video": {
     "canal": "Certeza PT",
     "formato": "short",
-    "hora_brt": "31/12 11:00",
-    "titulo": "C.S. Lewis: por que Deus permite o SOFRIMENTO?",
+    "hora_brt": "31/12 15:00",
+    "titulo": "Mito ou fato? Responda CORRENDO",
     "dias_de_reserva": 14
   },
   "inscritos_certeza_pt": {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 0,
-  "producao_atualizada_em_brt": "31/12 10:49"
+  "producao_atualizada_em_brt": "31/12 11:09"
 }
