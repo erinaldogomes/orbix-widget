@@ -1,25 +1,25 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T21:56:48Z",
-  "atualizado_em_brt": "01/01 18:56",
+  "atualizado_em": "2027-01-01T22:16:49Z",
+  "atualizado_em_brt": "01/01 19:16",
   "views_24h": {
-    "total": 1826,
+    "total": 2054,
     "mediana_7d": 2653,
-    "variacao_pct": -31,
+    "variacao_pct": -23,
     "seta": "baixo",
     "canais": {
-      "certeza_pt": 1684,
+      "certeza_pt": 1860,
       "dossie": 0,
-      "olho": 22,
-      "lila": 120
+      "olho": 26,
+      "lila": 168
     },
     "janela_horas": 24
   },
   "proximo_video": {
-    "canal": "Dossiê",
-    "formato": "longo",
-    "hora_brt": "01/01 19:00",
-    "titulo": "Se Deus pode tudo, por que existe sofrimento?",
+    "canal": "Certeza PT",
+    "formato": "short",
+    "hora_brt": "02/01 11:00",
+    "titulo": "Camaleão muda de cor pra se ESCONDER? Quase nunca",
     "dias_de_reserva": 13
   },
   "inscritos_certeza_pt": {
@@ -60,5 +60,5 @@
     }
   ],
   "prontos_hoje_total": 3,
-  "producao_atualizada_em_brt": "01/01 18:56"
+  "producao_atualizada_em_brt": "01/01 19:16"
 }
